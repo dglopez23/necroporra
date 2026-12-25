@@ -11,7 +11,7 @@
   if(!window.crypto||!crypto.subtle)return say('Abre el enlace con un navegador actualizado y con https.');
   try{
     const key=await crypto.subtle.importKey('raw',un(k),'AES-GCM',false,['decrypt']);let got=0;
-    const raw=async(f,bar)=>{for(let i=0;;i++)try{const x=await fetch(f+'?my37mazm');if(!x.ok)throw Error('red');if(!bar)return new Uint8Array(await x.arrayBuffer());const rd=x.body.getReader(),a=[];let n=0;for(;;){const{done,value}=await rd.read();if(done)break;a.push(value);n+=value.length;got+=value.length;$('p').value=got/6078443}const o=new Uint8Array(n);n=0;for(const b of a){o.set(b,n);n+=b.length}return o}catch(e){if(i>2)throw Error('red');await new Promise(f=>setTimeout(f,1200))}};
+    const raw=async(f,bar)=>{for(let i=0;;i++)try{const x=await fetch(f+'?my38htcj');if(!x.ok)throw Error('red');if(!bar)return new Uint8Array(await x.arrayBuffer());const rd=x.body.getReader(),a=[];let n=0;for(;;){const{done,value}=await rd.read();if(done)break;a.push(value);n+=value.length;got+=value.length;$('p').value=got/6126895}const o=new Uint8Array(n);n=0;for(const b of a){o.set(b,n);n+=b.length}return o}catch(e){if(i>2)throw Error('red');await new Promise(f=>setTimeout(f,1200))}};
     const dec=async b=>new Uint8Array(await crypto.subtle.decrypt({name:'AES-GCM',iv:b.subarray(0,12)},key,b.subarray(12)));
     const[a,b]=await Promise.all([raw('a.bin',1).then(dec),raw('b.bin',1).then(dec)]);
     put('np-k',k);const h=(q.get('h')||'').split('.');
